@@ -622,12 +622,19 @@ footer{background:var(--navy-2);border-top:1px solid var(--line);color:var(--mut
 <!--LEDGER:START-->
     <div class="score" id="score">
       <div><b id="scC">60</b><span>contributions</span></div>
-      <div><b id="scM">27</b><span>merged or accepted</span></div>
+      <div><b id="scM">28</b><span>merged or accepted</span></div>
       <div><b id="scP">44</b><span>projects</span></div>
     </div>
     <p class="lg-head"><span>Ledger</span><span>Merged first, then newest</span></p>
     <ol class="lg" id="lg">
       <li class="lg-rail" id="lgRail" aria-hidden="true"></li>
+      <li class="lg-row" data-status="merged" data-project="CycloneDX/specification">
+        <span class="lg-dot" aria-hidden="true"></span>
+        <p class="lg-date">8 Dec 2026</p>
+        <div><h3>CycloneDX/specification <span>#1272</span></h3>
+          <p class="t">Add FIPS186-5 to ECDSA and RFC7296 to IKE-PRF in the cryptography registry</p></div>
+        <div class="lg-meta"><span class="pill">Merged</span><a class="ext" href="https://github.com/CycloneDX/specification/pull/1272" rel="noopener">PR #1272 <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
+      </li>
       <li class="lg-row" data-status="merged" data-project="OWASP/wstg">
         <span class="lg-dot" aria-hidden="true"></span>
         <p class="lg-date">27 Nov 2026</p>
@@ -861,6 +868,13 @@ footer{background:var(--navy-2);border-top:1px solid var(--line);color:var(--mut
       </li>
       <li class="lg-row" data-status="proposed" data-project="cncf/contribute-site">
         <span class="lg-dot" aria-hidden="true"></span>
+        <p class="lg-date">10 Dec 2026</p>
+        <div><h3>cncf/contribute-site <span>#481</span></h3>
+          <p class="t">CNSC to NIST SP 800-53 mapping: CNSC-184, 129, 169, 192, 193 and 194 target controls whose text does not fit</p></div>
+        <div class="lg-meta"><span class="pill">Proposed</span><a class="ext" href="https://github.com/cncf/contribute-site/issues/481" rel="noopener">Issue #481 <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
+      </li>
+      <li class="lg-row" data-status="proposed" data-project="cncf/contribute-site">
+        <span class="lg-dot" aria-hidden="true"></span>
         <p class="lg-date">9 Dec 2026</p>
         <div><h3>cncf/contribute-site <span>#480</span></h3>
           <p class="t">CNSC to NIST SP 800-53 mapping: CNSC-151 and CNSC-152 target CM-3(4), whose text is about change-control membership</p></div>
@@ -886,13 +900,6 @@ footer{background:var(--navy-2);border-top:1px solid var(--line);color:var(--mut
         <div><h3>cisagov/ScubaGoggles <span>#1303</span></h3>
           <p class="t">Baselines cite MITRE ATT&amp;CK T1434, which is not an Enterprise technique (should be T1534), plus two label typos</p></div>
         <div class="lg-meta"><span class="pill">Proposed</span><a class="ext" href="https://github.com/cisagov/ScubaGoggles/issues/1303" rel="noopener">Issue #1303 <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
-      </li>
-      <li class="lg-row" data-status="open" data-project="CycloneDX/specification">
-        <span class="lg-dot" aria-hidden="true"></span>
-        <p class="lg-date">8 Dec 2026</p>
-        <div><h3>CycloneDX/specification <span>#1272</span></h3>
-          <p class="t">Add FIPS186-5 to ECDSA and RFC7296 to IKE-PRF in the cryptography registry</p></div>
-        <div class="lg-meta"><span class="pill">In review</span><a class="ext" href="https://github.com/CycloneDX/specification/pull/1272" rel="noopener">PR #1272 <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
       </li>
       <li class="lg-row" data-status="open" data-project="falcosecurity/rules">
         <span class="lg-dot" aria-hidden="true"></span>
@@ -935,13 +942,6 @@ footer{background:var(--navy-2);border-top:1px solid var(--line);color:var(--mut
         <div><h3>google/skills <span>#263</span></h3>
           <p class="t">secops-hunt 05_ot_ics_and_ai_workload_security.md: ATT&amp;CK ICS T0833 is deprecated and T0855 is revoked (now T1692.001)</p></div>
         <div class="lg-meta"><span class="pill">Proposed</span><a class="ext" href="https://github.com/google/skills/issues/263" rel="noopener">Issue #263 <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
-      </li>
-      <li class="lg-row" data-status="proposed" data-project="CycloneDX/specification">
-        <span class="lg-dot" aria-hidden="true"></span>
-        <p class="lg-date">23 Nov 2026</p>
-        <div><h3>CycloneDX/specification <span>#1249</span></h3>
-          <p class="t">[Defect]: cryptography-defs.json cites RFC 5996 (obsoleted by RFC 7296) and only FIPS 186-4 for ECDSA</p></div>
-        <div class="lg-meta"><span class="pill">Proposed</span><a class="ext" href="https://github.com/CycloneDX/specification/issues/1249" rel="noopener">Issue #1249 <svg class="arr" aria-hidden="true"><use href="#i-ne"/></svg></a></div>
       </li>
       <li class="lg-row" data-status="proposed" data-project="OWASP/Top10">
         <span class="lg-dot" aria-hidden="true"></span>
@@ -1052,7 +1052,7 @@ footer{background:var(--navy-2);border-top:1px solid var(--line);color:var(--mut
 <!--LEDGER:END-->
     <p class="ledger">Every public issue and pull request I have opened in someone else's repository, read from GitHub and rebuilt every two hours. Merged comes only from GitHub's own merged flag; closed-unmerged items are left out.</p>
   </div>
-  <p class="srcm note" data-r><!--ASOF:START-->Ledger as of 10 Dec 2026, read from GitHub (account tausif-ahmed-guardian) and rebuilt every two hours.<!--ASOF:END--></p>
+  <p class="srcm note" data-r><!--ASOF:START-->Ledger as of 11 Dec 2026, read from GitHub (account tausif-ahmed-guardian) and rebuilt every two hours.<!--ASOF:END--></p>
 </div></section>
 
 <!-- WRITING -->
